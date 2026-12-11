@@ -16,6 +16,11 @@ on:
         required: false
         default: false
         type: boolean
+      windows_only:
+        description: Build and draft only the Windows packages
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -25,12 +30,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - os: macos-15
-            platform: macos
-          - os: windows-2025
-            platform: windows
-    runs-on: ${{ matrix.os }}
+        platform: ${{ fromJSON(inputs.windows_only && '["windows"]' || '["macos", "windows"]') }}
+    runs-on: ${{ matrix.platform == 'windows' && 'windows-2025' || 'macos-15' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -124,12 +125,13 @@ jobs:
           pattern: offline-*
           path: draft-assets
           merge-multiple: true
-      - name: Verify packages from both builds
+      - name: Verify packages for the selected platforms
         env:
           RUN_ID: ${{ github.run_id }}
           RUN_ATTEMPT: ${{ github.run_attempt }}
           RELEASE_TAG: ${{ inputs.tag }}
           CANDIDATE_COMMIT: ${{ inputs.candidate_commit }}
+          WINDOWS_ONLY: ${{ inputs.windows_only }}
         run: python3 scripts/offline-draft.py verify draft-assets
       - name: Create or safely reuse draft
         env:
@@ -138,4 +140,5 @@ jobs:
           RUN_ATTEMPT: ${{ github.run_attempt }}
           RELEASE_TAG: ${{ inputs.tag }}
           CANDIDATE_COMMIT: ${{ inputs.candidate_commit }}
+          WINDOWS_ONLY: ${{ inputs.windows_only }}
         run: python3 scripts/offline-draft.py publish draft-assets

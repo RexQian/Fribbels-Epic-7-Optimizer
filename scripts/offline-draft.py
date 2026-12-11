@@ -295,11 +295,13 @@ def verify(root: Path) -> list[Path]:
     expected_commit = os.environ.get("CANDIDATE_COMMIT", commit)
     if not re.fullmatch(r"[0-9a-f]{40}", expected_commit) or expected_commit != commit:
         raise RuntimeError("Build commit differs from the reviewed candidate")
+    windows_only = os.environ.get("WINDOWS_ONLY") == "true"
+    platforms = ("windows",) if windows_only else ("macos", "windows")
     files: list[Path] = []
     names: set[str] = set()
     mac_arches: dict[str, set[str]] = {"zip": set(), "dmg": set()}
     windows_kinds = set()
-    for platform in ("macos", "windows"):
+    for platform in platforms:
         meta_path = root / f"build-{platform}.json"
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
         if any(str(meta.get(key)) != value for key, value in (
@@ -330,15 +332,17 @@ def verify(root: Path) -> list[Path]:
             names.add(name)
             files.append(path)
         files.append(meta_path)
-    if any(arches != {"x64", "arm64"} for arches in mac_arches.values()):
+    if not windows_only and any(arches != {"x64", "arm64"} for arches in mac_arches.values()):
         raise RuntimeError("Draft is missing an x64 or arm64 macOS ZIP or DMG")
     if windows_kinds != {'exe', 'zip'}:
         raise RuntimeError('Draft is missing Windows EXE or ZIP')
+    if windows_only and set(root.iterdir()) != set(files):
+        raise RuntimeError("Windows-only draft contains untracked artifacts")
     return files
 
 
 def ensure_tag(tag: str, commit: str) -> None:
-    """Create the lightweight tag only after both packages verify; never move it."""
+    """Create the lightweight tag only after the required packages verify; never move it."""
     repo = os.environ.get("GITHUB_REPOSITORY", "RexQian/Fribbels-Epic-7-Optimizer")
     if repo != "RexQian/Fribbels-Epic-7-Optimizer":
         raise RuntimeError("Unexpected release repository")
