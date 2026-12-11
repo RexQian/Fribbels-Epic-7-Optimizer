@@ -835,6 +835,17 @@
       "health": 39
     }
   },
+  "Dreamless Sleep": {
+    "code": "efh31",
+    "name": "Dreamless Sleep",
+    "rarity": 5,
+    "role": "manauser",
+    "stats": {
+      "attack": 9,
+      "defense": 0,
+      "health": 76
+    }
+  },
   "Dreamlike Holiday": {
     "code": "efr27",
     "name": "Dreamlike Holiday",

@@ -1,6 +1,6 @@
 const { ipcRenderer } = require('electron');
 global.ipcRenderer = ipcRenderer;
-const currentVersion = "1.12.10-offline";
+const currentVersion = "1.12.11-offline";
 
 global.TEST = false;
 

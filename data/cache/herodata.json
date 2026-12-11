@@ -15248,7 +15248,14 @@
       }
     },
     "code": "c5016",
-    "ex_equip": [],
+    "ex_equip": [
+      {
+        "stat": {
+          "type": "speed",
+          "value": 5
+        }
+      }
+    ],
     "name": "Holiday Yufine",
     "rarity": 5,
     "role": "warrior",
@@ -23156,6 +23163,87 @@
     },
     "zodiac": "scales"
   },
+  "Nil": {
+    "_id": "nil",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/main/data/cachedimages/c1189_s.png",
+      "image": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/main/data/cachedimages/question_circle.png",
+      "thumbnail": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/main/data/cachedimages/c1189_l.png"
+    },
+    "attribute": "wind",
+    "calculatedStatus": {
+      "lv50FiveStarFullyAwakened": {
+        "atk": 498,
+        "chc": 0.15,
+        "chd": 1.5,
+        "cp": 16072,
+        "dac": 0.03,
+        "def": 625,
+        "eff": 0,
+        "efr": 0,
+        "hp": 4578,
+        "spd": 100
+      },
+      "lv60SixStarFullyAwakened": {
+        "atk": 621,
+        "chc": 0.15,
+        "chd": 1.5,
+        "cp": 20427,
+        "dac": 0.03,
+        "def": 775,
+        "eff": 0,
+        "efr": 0,
+        "hp": 6034,
+        "spd": 100
+      }
+    },
+    "code": "c1189",
+    "ex_equip": [],
+    "name": "Nil",
+    "rarity": 5,
+    "role": "manauser",
+    "self_devotion": {
+      "grades": {
+        "A": 0.11,
+        "B": 0.07,
+        "S": 0.15,
+        "SS": 0.18,
+        "SSS": 0.21
+      },
+      "type": "max_hp_rate"
+    },
+    "skills": {
+      "S1": {
+        "hitTypes": [
+          "normal",
+          "miss"
+        ],
+        "note": "100% penetration",
+        "options": [],
+        "penetration": 1,
+        "pow": 1,
+        "rate": 0.65,
+        "targets": 1
+      },
+      "S2": {
+        "hitTypes": [],
+        "options": []
+      },
+      "S3": {
+        "hitTypes": [
+          "normal",
+          "miss"
+        ],
+        "note": "100% penetration",
+        "options": [],
+        "penetration": 1,
+        "pow": 1,
+        "rate": 1,
+        "targets": 3
+      }
+    },
+    "zodiac": "crab"
+  },
   "Notos": {
     "_id": "notos",
     "assets": {
@@ -24422,6 +24510,96 @@
       }
     },
     "zodiac": "twins"
+  },
+  "Psyche": {
+    "_id": "psyche",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/main/data/cachedimages/c2188_s.png",
+      "image": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/main/data/cachedimages/question_circle.png",
+      "thumbnail": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/main/data/cachedimages/c2188_l.png"
+    },
+    "attribute": "aether",
+    "calculatedStatus": {
+      "lv50FiveStarFullyAwakened": {
+        "atk": 636,
+        "chc": 0.15,
+        "chd": 1.5,
+        "cp": 17444,
+        "dac": 0.03,
+        "def": 585,
+        "eff": 0,
+        "efr": 0,
+        "hp": 5838,
+        "spd": 95
+      },
+      "lv60SixStarFullyAwakened": {
+        "atk": 794,
+        "chc": 0.15,
+        "chd": 1.5,
+        "cp": 22291,
+        "dac": 0.03,
+        "def": 767,
+        "eff": 0,
+        "efr": 0,
+        "hp": 7332,
+        "spd": 95
+      }
+    },
+    "code": "c2188",
+    "ex_equip": [],
+    "name": "Psyche",
+    "rarity": 5,
+    "role": "knight",
+    "self_devotion": {
+      "grades": {
+        "A": 0.14,
+        "B": 0.09,
+        "S": 0.19,
+        "SS": 0.23,
+        "SSS": 0.27
+      },
+      "type": "res"
+    },
+    "skills": {
+      "S1": {
+        "hitTypes": [
+          "crit",
+          "crushing",
+          "normal",
+          "miss"
+        ],
+        "options": [],
+        "pow": 0.9,
+        "rate": 0.6,
+        "selfDefScaling": 0.8,
+        "targets": 3
+      },
+      "S2": {
+        "hitTypes": [
+          "crit",
+          "crushing",
+          "normal",
+          "miss"
+        ],
+        "options": [],
+        "pow": 1,
+        "rate": 0,
+        "targets": 1
+      },
+      "S3": {
+        "hitTypes": [],
+        "options": [
+          {
+            "name": "S3 heal",
+            "pow": 0,
+            "rate": 0,
+            "selfHpScaling": 1,
+            "targets": 0
+          }
+        ]
+      }
+    },
+    "zodiac": "crab"
   },
   "Purrgis": {
     "_id": "purrgis",
@@ -27301,7 +27479,14 @@
       }
     },
     "code": "c1180",
-    "ex_equip": [],
+    "ex_equip": [
+      {
+        "stat": {
+          "type": "speed",
+          "value": 5
+        }
+      }
+    ],
     "name": "Ruiza",
     "rarity": 5,
     "role": "ranger",
