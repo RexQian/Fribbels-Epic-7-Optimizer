@@ -3783,6 +3783,95 @@
     },
     "zodiac": "scorpion"
   },
+  "Azure Blood Ravi": {
+    "_id": "azure-blood-ravi",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/main/data/cachedimages/c5019_s.png",
+      "image": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/main/data/cachedimages/question_circle.png",
+      "thumbnail": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/main/data/cachedimages/c5019_l.png"
+    },
+    "attribute": "ice",
+    "calculatedStatus": {
+      "lv50FiveStarFullyAwakened": {
+        "atk": 984,
+        "chc": 0.23,
+        "chd": 1.5,
+        "cp": 16320,
+        "dac": 0.03,
+        "def": 381,
+        "eff": 0,
+        "efr": 0,
+        "hp": 4735,
+        "spd": 113
+      },
+      "lv60SixStarFullyAwakened": {
+        "atk": 1228,
+        "chc": 0.23,
+        "chd": 1.5,
+        "cp": 20839,
+        "dac": 0.03,
+        "def": 473,
+        "eff": 0,
+        "efr": 0,
+        "hp": 6266,
+        "spd": 113
+      }
+    },
+    "code": "c5019",
+    "ex_equip": [],
+    "name": "Azure Blood Ravi",
+    "rarity": 5,
+    "role": "assassin",
+    "self_devotion": {
+      "grades": {
+        "A": 0.11,
+        "B": 0.07,
+        "S": 0.15,
+        "SS": 0.18,
+        "SSS": 0.21
+      },
+      "type": "max_hp_rate"
+    },
+    "skills": {
+      "S1": {
+        "hitTypes": [
+          "crit",
+          "crushing",
+          "normal",
+          "miss"
+        ],
+        "options": [],
+        "pow": 1,
+        "rate": 0.8,
+        "targets": 1
+      },
+      "S2": {
+        "hitTypes": [
+          "crit",
+          "crushing",
+          "normal",
+          "miss"
+        ],
+        "options": [],
+        "pow": 0,
+        "rate": 0,
+        "targets": 1
+      },
+      "S3": {
+        "hitTypes": [
+          "crit",
+          "crushing",
+          "normal",
+          "miss"
+        ],
+        "options": [],
+        "pow": 1,
+        "rate": 1.7,
+        "targets": 1
+      }
+    },
+    "zodiac": "scorpion"
+  },
   "Baal & Sezan": {
     "_id": "baal-sezan",
     "assets": {
@@ -7812,7 +7901,7 @@
             "selfAtkScaling": 0.5
           }
         ],
-        "pow": 1,
+        "pow": 0,
         "rate": 0,
         "targets": 1
       },
@@ -9470,16 +9559,8 @@
         "targets": 1
       },
       "S2": {
-        "hitTypes": [
-          "crit",
-          "crushing",
-          "normal",
-          "miss"
-        ],
-        "options": [],
-        "pow": 1,
-        "rate": 0,
-        "targets": 1
+        "hitTypes": [],
+        "options": []
       },
       "S3": {
         "hitTypes": [
@@ -11587,7 +11668,7 @@
           "miss"
         ],
         "options": [],
-        "pow": 1,
+        "pow": 0,
         "rate": 0,
         "targets": 1
       },
@@ -13827,7 +13908,7 @@
           "miss"
         ],
         "options": [],
-        "pow": 1,
+        "pow": 0,
         "rate": 0,
         "targets": 1
       },
@@ -17689,7 +17770,7 @@
           "miss"
         ],
         "options": [],
-        "pow": 1,
+        "pow": 0,
         "rate": 0,
         "targets": 1
       },
@@ -19731,7 +19812,7 @@
           "miss"
         ],
         "options": [],
-        "pow": 1,
+        "pow": 0,
         "rate": 0,
         "targets": 1
       },
@@ -24583,7 +24664,8 @@
         ],
         "options": [],
         "pow": 1,
-        "rate": 0,
+        "rate": 1.5,
+        "selfDefScaling": 1.85,
         "targets": 1
       },
       "S3": {
@@ -24948,7 +25030,7 @@
           "miss"
         ],
         "options": [],
-        "pow": 1,
+        "pow": 0,
         "rate": 0,
         "targets": 3
       },
@@ -30502,7 +30584,7 @@
           "miss"
         ],
         "options": [],
-        "pow": 1,
+        "pow": 0,
         "rate": 0,
         "targets": 1
       },
@@ -30960,7 +31042,7 @@
           "miss"
         ],
         "options": [],
-        "pow": 1,
+        "pow": 0,
         "rate": 0,
         "targets": 3
       },
@@ -34026,7 +34108,7 @@
           "miss"
         ],
         "options": [],
-        "pow": 1,
+        "pow": 0,
         "rate": 0,
         "targets": 3
       },
@@ -35363,7 +35445,7 @@
           "miss"
         ],
         "options": [],
-        "pow": 1,
+        "pow": 0,
         "rate": 0,
         "targets": 1
       },
